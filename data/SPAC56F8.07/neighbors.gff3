@@ -1,0 +1,32 @@
+I	Liftoff	gene	1147199	1148505	.	-	.	ID=SPAC56F8.05c;Name=mug64;characterisation_status=biological role inferred;uniprot=Q10253;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC56F8.05c_0
+I	Liftoff	mRNA	1147199	1148505	.	-	.	ID=SPAC56F8.05c.1;Parent=SPAC56F8.05c;product=Golgi BAR domain protein;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=mug64
+I	Liftoff	exon	1147199	1147563	.	-	.	ID=SPAC56F8.05c.1:exon:5;Parent=SPAC56F8.05c.1;product=Golgi BAR domain protein;extra_copy_number=0;Name=mug64
+I	Liftoff	exon	1147697	1147904	.	-	.	ID=SPAC56F8.05c.1:exon:4;Parent=SPAC56F8.05c.1;product=Golgi BAR domain protein;extra_copy_number=0;Name=mug64
+I	Liftoff	exon	1148019	1148186	.	-	.	ID=SPAC56F8.05c.1:exon:3;Parent=SPAC56F8.05c.1;product=Golgi BAR domain protein;extra_copy_number=0;Name=mug64
+I	Liftoff	exon	1148231	1148278	.	-	.	ID=SPAC56F8.05c.1:exon:2;Parent=SPAC56F8.05c.1;product=Golgi BAR domain protein;extra_copy_number=0;Name=mug64
+I	Liftoff	exon	1148434	1148505	.	-	.	ID=SPAC56F8.05c.1:exon:1;Parent=SPAC56F8.05c.1;product=Golgi BAR domain protein;extra_copy_number=0;Name=mug64
+I	Liftoff	CDS	1147199	1147563	.	-	2	ID=SPAC56F8.05c.1:CDS:5;Parent=SPAC56F8.05c.1;product=Golgi BAR domain protein;extra_copy_number=0;Name=mug64
+I	Liftoff	CDS	1147697	1147904	.	-	0	ID=SPAC56F8.05c.1:CDS:4;Parent=SPAC56F8.05c.1;product=Golgi BAR domain protein;extra_copy_number=0;Name=mug64
+I	Liftoff	CDS	1148019	1148186	.	-	0	ID=SPAC56F8.05c.1:CDS:3;Parent=SPAC56F8.05c.1;product=Golgi BAR domain protein;extra_copy_number=0;Name=mug64
+I	Liftoff	CDS	1148231	1148278	.	-	0	ID=SPAC56F8.05c.1:CDS:2;Parent=SPAC56F8.05c.1;product=Golgi BAR domain protein;extra_copy_number=0;Name=mug64
+I	Liftoff	CDS	1148434	1148505	.	-	0	ID=SPAC56F8.05c.1:CDS:1;Parent=SPAC56F8.05c.1;product=Golgi BAR domain protein;extra_copy_number=0;Name=mug64
+I	Liftoff	gene	1148854	1150233	.	-	.	ID=SPAC56F8.06c;Name=alg10;characterisation_status=biological role published;uniprot=Q10254;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC56F8.06c_0
+I	Liftoff	mRNA	1148854	1150233	.	-	.	ID=SPAC56F8.06c.1;Parent=SPAC56F8.06c;product=dolichyl-phosphate-glucose-glycolipid alpha-glucosyltransferase Alg10;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=alg10
+I	Liftoff	exon	1148854	1149256	.	-	.	ID=SPAC56F8.06c.1:exon:2;Parent=SPAC56F8.06c.1;product=dolichyl-phosphate-glucose-glycolipid alpha-glucosyltransferase Alg10;extra_copy_number=0;Name=alg10
+I	Liftoff	exon	1149299	1150233	.	-	.	ID=SPAC56F8.06c.1:exon:1;Parent=SPAC56F8.06c.1;product=dolichyl-phosphate-glucose-glycolipid alpha-glucosyltransferase Alg10;extra_copy_number=0;Name=alg10
+I	Liftoff	CDS	1148854	1149256	.	-	1	ID=SPAC56F8.06c.1:CDS:2;Parent=SPAC56F8.06c.1;product=dolichyl-phosphate-glucose-glycolipid alpha-glucosyltransferase Alg10;extra_copy_number=0;Name=alg10
+I	Liftoff	CDS	1149299	1150233	.	-	0	ID=SPAC56F8.06c.1:CDS:1;Parent=SPAC56F8.06c.1;product=dolichyl-phosphate-glucose-glycolipid alpha-glucosyltransferase Alg10;extra_copy_number=0;Name=alg10
+I	TBtools	gene	1151137	1151619	.	+	.	ID=SPAC56F8.07;Name=ema19;characterisation_status=biological role inferred;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC56F8.07_0
+I	GSAman	mRNA	1151137	1151619	.	+	.	ID=SPAC56F8.07.1;Parent=SPAC56F8.07;product=ER membrane integral protein involved in protein targeting to mitochondrion Ema19;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True;Name=ema19
+I	GSAman	exon	1151137	1151619	.	+	.	ID=SPAC56F8.07.1:exon:1;Parent=SPAC56F8.07.1;product=ER membrane integral protein involved in protein targeting to mitochondrion Ema19;extra_copy_number=0;Name=ema19
+I	GSAman	CDS	1151137	1151619	.	+	0	ID=SPAC56F8.07.1:CDS:1;Parent=SPAC56F8.07.1;product=ER membrane integral protein involved in protein targeting to mitochondrion Ema19;extra_copy_number=0;Name=ema19
+I	Liftoff	gene	1151632	1152744	.	+	.	ID=SPAC56F8.08;Name=mud1;characterisation_status=biological role published;uniprot=Q10256;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC56F8.08_0
+I	Liftoff	mRNA	1151632	1152744	.	+	.	ID=SPAC56F8.08.1;Parent=SPAC56F8.08;product=UBA domain protein Mud1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=mud1
+I	Liftoff	exon	1151632	1151835	.	+	.	ID=SPAC56F8.08.1:exon:1;Parent=SPAC56F8.08.1;product=UBA domain protein Mud1;extra_copy_number=0;Name=mud1
+I	Liftoff	exon	1151950	1152744	.	+	.	ID=SPAC56F8.08.1:exon:2;Parent=SPAC56F8.08.1;product=UBA domain protein Mud1;extra_copy_number=0;Name=mud1
+I	Liftoff	CDS	1151632	1151835	.	+	0	ID=SPAC56F8.08.1:CDS:1;Parent=SPAC56F8.08.1;product=UBA domain protein Mud1;extra_copy_number=0;Name=mud1
+I	Liftoff	CDS	1151950	1152744	.	+	0	ID=SPAC56F8.08.1:CDS:2;Parent=SPAC56F8.08.1;product=UBA domain protein Mud1;extra_copy_number=0;Name=mud1
+I	Liftoff	gene	1153123	1154079	.	+	.	ID=SPAC56F8.09;Name=rrp8;characterisation_status=biological role published;uniprot=Q10257;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC56F8.09_0
+I	Liftoff	mRNA	1153123	1154079	.	+	.	ID=SPAC56F8.09.1;Parent=SPAC56F8.09;product=rRNA methyltransferase Rrp8;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=rrp8
+I	Liftoff	exon	1153123	1154079	.	+	.	ID=SPAC56F8.09.1:exon:1;Parent=SPAC56F8.09.1;product=rRNA methyltransferase Rrp8;extra_copy_number=0;Name=rrp8
+I	Liftoff	CDS	1153123	1154079	.	+	0	ID=SPAC56F8.09.1:CDS:1;Parent=SPAC56F8.09.1;product=rRNA methyltransferase Rrp8;extra_copy_number=0;Name=rrp8

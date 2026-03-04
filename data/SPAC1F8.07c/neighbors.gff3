@@ -1,0 +1,20 @@
+I	Liftoff	gene	108991	109539	.	+	.	ID=SPAC1F8.05;Name=isp3;characterisation_status=biological role published;uniprot=P40899;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC1F8.05_0
+I	Liftoff	mRNA	108991	109539	.	+	.	ID=SPAC1F8.05.1;Parent=SPAC1F8.05;product=spore wall structural constituent Isp3;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=isp3
+I	Liftoff	exon	108991	109539	.	+	.	ID=SPAC1F8.05.1:exon:1;Parent=SPAC1F8.05.1;product=spore wall structural constituent Isp3;extra_copy_number=0;Name=isp3
+I	Liftoff	CDS	108991	109539	.	+	0	ID=SPAC1F8.05.1:CDS:1;Parent=SPAC1F8.05.1;product=spore wall structural constituent Isp3;extra_copy_number=0;Name=isp3
+I	Liftoff	gene	112496	113653	.	+	.	ID=SPAC1F8.06;Name=pfl8;characterisation_status=biological role published;uniprot=Q92344;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC1F8.06_0
+I	Liftoff	mRNA	112496	113653	.	+	.	ID=SPAC1F8.06.1;Parent=SPAC1F8.06;product=cell surface glycoprotein, flocculin Pfl8;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=pfl8
+I	Liftoff	exon	112496	113653	.	+	.	ID=SPAC1F8.06.1:exon:1;Parent=SPAC1F8.06.1;product=cell surface glycoprotein, flocculin Pfl8;extra_copy_number=0;Name=pfl8
+I	Liftoff	CDS	112496	113653	.	+	0	ID=SPAC1F8.06.1:CDS:1;Parent=SPAC1F8.06.1;product=cell surface glycoprotein, flocculin Pfl8;extra_copy_number=0;Name=pfl8
+I	Liftoff	gene	114321	116030	.	-	.	ID=SPAC1F8.07c;Name=pdc101;characterisation_status=biological role inferred;uniprot=Q92345;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=0.999;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC1F8.07c_0
+I	Liftoff	mRNA	114321	116030	.	-	.	ID=SPAC1F8.07c.1;Parent=SPAC1F8.07c;product=pyruvate decarboxylase;matches_ref_protein=False;valid_ORF=True;extra_copy_number=0;Name=pdc101
+I	Liftoff	exon	114321	116030	.	-	.	ID=SPAC1F8.07c.1:exon:1;Parent=SPAC1F8.07c.1;product=pyruvate decarboxylase;extra_copy_number=0;Name=pdc101
+I	Liftoff	CDS	114321	116030	.	-	0	ID=SPAC1F8.07c.1:CDS:1;Parent=SPAC1F8.07c.1;product=pyruvate decarboxylase;extra_copy_number=0;Name=pdc101
+I	Liftoff	gene	116427	116789	.	+	.	ID=SPAC1F8.08;characterisation_status=Schizosaccharomyces pombe specific protein, uncharacterized;uniprot=Q9C113;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC1F8.08_0;Name=SPAC1F8.08
+I	Liftoff	mRNA	116427	116789	.	+	.	ID=SPAC1F8.08.1;Parent=SPAC1F8.08;product=Schizosaccharomyces pombe specific protein;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=SPAC1F8.08
+I	Liftoff	exon	116427	116789	.	+	.	ID=SPAC1F8.08.1:exon:1;Parent=SPAC1F8.08.1;product=Schizosaccharomyces pombe specific protein;extra_copy_number=0;Name=SPAC1F8.08
+I	Liftoff	CDS	116427	116789	.	+	0	ID=SPAC1F8.08.1:CDS:1;Parent=SPAC1F8.08.1;product=Schizosaccharomyces pombe specific protein;extra_copy_number=0;Name=SPAC1F8.08
+I	Liftoff	gene	119451	119684	.	+	.	ID=SPAC11D3.19;characterisation_status=Schizosaccharomyces pombe specific protein, uncharacterized;uniprot=G2TRM3;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC11D3.19_0;Name=SPAC11D3.19
+I	Liftoff	mRNA	119451	119684	.	+	.	ID=SPAC11D3.19.1;Parent=SPAC11D3.19;product=Schizosaccharomyces pombe specific microprotein, GPI anchored;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=SPAC11D3.19
+I	Liftoff	exon	119451	119684	.	+	.	ID=SPAC11D3.19.1:exon:1;Parent=SPAC11D3.19.1;product=Schizosaccharomyces pombe specific microprotein, GPI anchored;extra_copy_number=0;Name=SPAC11D3.19
+I	Liftoff	CDS	119451	119684	.	+	0	ID=SPAC11D3.19.1:CDS:1;Parent=SPAC11D3.19.1;product=Schizosaccharomyces pombe specific microprotein, GPI anchored;extra_copy_number=0;Name=SPAC11D3.19

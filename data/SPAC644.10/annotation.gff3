@@ -1,0 +1,52 @@
+I	Liftoff	gene	2698934	2700283	.	+	.	ID=SPAC644.07;Name=bcs1;characterisation_status=biological role inferred;uniprot=Q9P6Q3;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC644.07_0
+I	Liftoff	mRNA	2698934	2700283	.	+	.	ID=SPAC644.07.1;Parent=SPAC644.07;product=mitochondrial Rieske ISP assembly ATPase Bcs1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	2698934	2700283	.	+	.	ID=SPAC644.07.1:exon:1;Parent=SPAC644.07.1;product=mitochondrial Rieske ISP assembly ATPase Bcs1;extra_copy_number=0
+I	Liftoff	CDS	2698934	2700283	.	+	0	ID=SPAC644.07.1:CDS:1;Parent=SPAC644.07.1;product=mitochondrial Rieske ISP assembly ATPase Bcs1;extra_copy_number=0
+I	Liftoff	gene	2700723	2701426	.	+	.	ID=SPAC644.08;Name=utr4;characterisation_status=biological role inferred;uniprot=Q9P6Q2;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC644.08_0
+I	Liftoff	mRNA	2700723	2701426	.	+	.	ID=SPAC644.08.1;Parent=SPAC644.08;product=methionine salvage haloacid dehalogenase-like hydrolase Utr4;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	2700723	2700791	.	+	.	ID=SPAC644.08.1:exon:1;Parent=SPAC644.08.1;product=methionine salvage haloacid dehalogenase-like hydrolase Utr4;extra_copy_number=0
+I	Liftoff	exon	2700845	2701426	.	+	.	ID=SPAC644.08.1:exon:2;Parent=SPAC644.08.1;product=methionine salvage haloacid dehalogenase-like hydrolase Utr4;extra_copy_number=0
+I	Liftoff	CDS	2700723	2700791	.	+	0	ID=SPAC644.08.1:CDS:1;Parent=SPAC644.08.1;product=methionine salvage haloacid dehalogenase-like hydrolase Utr4;extra_copy_number=0
+I	Liftoff	CDS	2700845	2701426	.	+	0	ID=SPAC644.08.1:CDS:2;Parent=SPAC644.08.1;product=methionine salvage haloacid dehalogenase-like hydrolase Utr4;extra_copy_number=0
+I	Liftoff	gene	2702231	2703520	.	+	.	ID=SPAC644.09;characterisation_status=biological role inferred;uniprot=Q9P6Q1;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC644.09_0
+I	Liftoff	mRNA	2702231	2703520	.	+	.	ID=SPAC644.09.1;Parent=SPAC644.09;product=pyridoxal phosphate homeostasis protein;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	2702231	2702299	.	+	.	ID=SPAC644.09.1:exon:1;Parent=SPAC644.09.1;product=pyridoxal phosphate homeostasis protein;extra_copy_number=0
+I	Liftoff	exon	2702681	2702800	.	+	.	ID=SPAC644.09.1:exon:2;Parent=SPAC644.09.1;product=pyridoxal phosphate homeostasis protein;extra_copy_number=0
+I	Liftoff	exon	2702936	2703271	.	+	.	ID=SPAC644.09.1:exon:3;Parent=SPAC644.09.1;product=pyridoxal phosphate homeostasis protein;extra_copy_number=0
+I	Liftoff	exon	2703332	2703520	.	+	.	ID=SPAC644.09.1:exon:4;Parent=SPAC644.09.1;product=pyridoxal phosphate homeostasis protein;extra_copy_number=0
+I	Liftoff	CDS	2702231	2702299	.	+	0	ID=SPAC644.09.1:CDS:1;Parent=SPAC644.09.1;product=pyridoxal phosphate homeostasis protein;extra_copy_number=0
+I	Liftoff	CDS	2702681	2702800	.	+	0	ID=SPAC644.09.1:CDS:2;Parent=SPAC644.09.1;product=pyridoxal phosphate homeostasis protein;extra_copy_number=0
+I	Liftoff	CDS	2702936	2703271	.	+	0	ID=SPAC644.09.1:CDS:3;Parent=SPAC644.09.1;product=pyridoxal phosphate homeostasis protein;extra_copy_number=0
+I	Liftoff	CDS	2703332	2703520	.	+	0	ID=SPAC644.09.1:CDS:4;Parent=SPAC644.09.1;product=pyridoxal phosphate homeostasis protein;extra_copy_number=0
+I	TBtools	gene	2703992	2704330	.	+	.	ID=SPAC644.10;Name=med11;characterisation_status=biological role published;uniprot=Q9P6Q0;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC644.10_0
+I	GSAman	mRNA	2703992	2704330	.	+	.	ID=SPAC644.10.1;Parent=SPAC644.10;product=mediator complex subunit Med11;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True
+I	GSAman	exon	2703992	2704330	.	+	.	ID=SPAC644.10.1:exon:1;Parent=SPAC644.10.1;product=mediator complex subunit Med11;extra_copy_number=0
+I	GSAman	CDS	2703992	2704330	.	+	0	ID=SPAC644.10.1:CDS:1;Parent=SPAC644.10.1;product=mediator complex subunit Med11;extra_copy_number=0
+I	Liftoff	gene	2704559	2706057	.	-	.	ID=SPAC644.11c;Name=pkp1;characterisation_status=biological role inferred;uniprot=Q9P6P9;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC644.11c_0
+I	Liftoff	mRNA	2704559	2706057	.	-	.	ID=SPAC644.11c.1;Parent=SPAC644.11c;product=mitochondrial pyruvate dehydrogenase (lipoamide) kinase Pkp1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	2704559	2704702	.	-	.	ID=SPAC644.11c.1:exon:4;Parent=SPAC644.11c.1;product=mitochondrial pyruvate dehydrogenase (lipoamide) kinase Pkp1;extra_copy_number=0
+I	Liftoff	exon	2704762	2705634	.	-	.	ID=SPAC644.11c.1:exon:3;Parent=SPAC644.11c.1;product=mitochondrial pyruvate dehydrogenase (lipoamide) kinase Pkp1;extra_copy_number=0
+I	Liftoff	exon	2705714	2705880	.	-	.	ID=SPAC644.11c.1:exon:2;Parent=SPAC644.11c.1;product=mitochondrial pyruvate dehydrogenase (lipoamide) kinase Pkp1;extra_copy_number=0
+I	Liftoff	exon	2705964	2706057	.	-	.	ID=SPAC644.11c.1:exon:1;Parent=SPAC644.11c.1;product=mitochondrial pyruvate dehydrogenase (lipoamide) kinase Pkp1;extra_copy_number=0
+I	Liftoff	CDS	2704559	2704702	.	-	0	ID=SPAC644.11c.1:CDS:4;Parent=SPAC644.11c.1;product=mitochondrial pyruvate dehydrogenase (lipoamide) kinase Pkp1;extra_copy_number=0
+I	Liftoff	CDS	2704762	2705634	.	-	0	ID=SPAC644.11c.1:CDS:3;Parent=SPAC644.11c.1;product=mitochondrial pyruvate dehydrogenase (lipoamide) kinase Pkp1;extra_copy_number=0
+I	Liftoff	CDS	2705714	2705880	.	-	2	ID=SPAC644.11c.1:CDS:2;Parent=SPAC644.11c.1;product=mitochondrial pyruvate dehydrogenase (lipoamide) kinase Pkp1;extra_copy_number=0
+I	Liftoff	CDS	2705964	2706057	.	-	0	ID=SPAC644.11c.1:CDS:1;Parent=SPAC644.11c.1;product=mitochondrial pyruvate dehydrogenase (lipoamide) kinase Pkp1;extra_copy_number=0
+I	Liftoff	gene	2707286	2709862	.	+	.	ID=SPAC644.12;Name=cdc5;characterisation_status=biological role published;uniprot=P39964;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC644.12_0
+I	Liftoff	mRNA	2707286	2709862	.	+	.	ID=SPAC644.12.1;Parent=SPAC644.12;product=Prp19 complex subunit Cdc5/Cef1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	2707286	2707304	.	+	.	ID=SPAC644.12.1:exon:1;Parent=SPAC644.12.1;product=Prp19 complex subunit Cdc5/Cef1;extra_copy_number=0
+I	Liftoff	exon	2707345	2707364	.	+	.	ID=SPAC644.12.1:exon:2;Parent=SPAC644.12.1;product=Prp19 complex subunit Cdc5/Cef1;extra_copy_number=0
+I	Liftoff	exon	2707431	2707445	.	+	.	ID=SPAC644.12.1:exon:3;Parent=SPAC644.12.1;product=Prp19 complex subunit Cdc5/Cef1;extra_copy_number=0
+I	Liftoff	exon	2707510	2707629	.	+	.	ID=SPAC644.12.1:exon:4;Parent=SPAC644.12.1;product=Prp19 complex subunit Cdc5/Cef1;extra_copy_number=0
+I	Liftoff	exon	2707699	2708147	.	+	.	ID=SPAC644.12.1:exon:5;Parent=SPAC644.12.1;product=Prp19 complex subunit Cdc5/Cef1;extra_copy_number=0
+I	Liftoff	exon	2708212	2709862	.	+	.	ID=SPAC644.12.1:exon:6;Parent=SPAC644.12.1;product=Prp19 complex subunit Cdc5/Cef1;extra_copy_number=0
+I	Liftoff	CDS	2707286	2707304	.	+	0	ID=SPAC644.12.1:CDS:1;Parent=SPAC644.12.1;product=Prp19 complex subunit Cdc5/Cef1;extra_copy_number=0
+I	Liftoff	CDS	2707345	2707364	.	+	2	ID=SPAC644.12.1:CDS:2;Parent=SPAC644.12.1;product=Prp19 complex subunit Cdc5/Cef1;extra_copy_number=0
+I	Liftoff	CDS	2707431	2707445	.	+	0	ID=SPAC644.12.1:CDS:3;Parent=SPAC644.12.1;product=Prp19 complex subunit Cdc5/Cef1;extra_copy_number=0
+I	Liftoff	CDS	2707510	2707629	.	+	0	ID=SPAC644.12.1:CDS:4;Parent=SPAC644.12.1;product=Prp19 complex subunit Cdc5/Cef1;extra_copy_number=0
+I	Liftoff	CDS	2707699	2708147	.	+	0	ID=SPAC644.12.1:CDS:5;Parent=SPAC644.12.1;product=Prp19 complex subunit Cdc5/Cef1;extra_copy_number=0
+I	Liftoff	CDS	2708212	2709862	.	+	1	ID=SPAC644.12.1:CDS:6;Parent=SPAC644.12.1;product=Prp19 complex subunit Cdc5/Cef1;extra_copy_number=0
+I	Liftoff	gene	2709946	2710623	.	-	.	ID=SPAC644.13c;Name=yip4;characterisation_status=biological role inferred;uniprot=Q9P6P8;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC644.13c_0
+I	Liftoff	mRNA	2709946	2710623	.	-	.	ID=SPAC644.13c.1;Parent=SPAC644.13c;product=Rab GTPase binding protein Yip4;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	2709946	2710623	.	-	.	ID=SPAC644.13c.1:exon:1;Parent=SPAC644.13c.1;product=Rab GTPase binding protein Yip4;extra_copy_number=0
+I	Liftoff	CDS	2709946	2710623	.	-	0	ID=SPAC644.13c.1:CDS:1;Parent=SPAC644.13c.1;product=Rab GTPase binding protein Yip4;extra_copy_number=0

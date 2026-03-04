@@ -1,0 +1,30 @@
+I	Liftoff	gene	4616949	4617779	.	+	.	ID=SPAC12B10.13;Name=gid8;characterisation_status=biological role inferred;uniprot=Q10446;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC12B10.13_0
+I	Liftoff	mRNA	4616949	4617779	.	+	.	ID=SPAC12B10.13.1;Parent=SPAC12B10.13;product=GID complex subunit Gid8;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=gid8
+I	Liftoff	exon	4616949	4617049	.	+	.	ID=SPAC12B10.13.1:exon:1;Parent=SPAC12B10.13.1;product=GID complex subunit Gid8;extra_copy_number=0;Name=gid8
+I	Liftoff	exon	4617114	4617309	.	+	.	ID=SPAC12B10.13.1:exon:2;Parent=SPAC12B10.13.1;product=GID complex subunit Gid8;extra_copy_number=0;Name=gid8
+I	Liftoff	exon	4617354	4617779	.	+	.	ID=SPAC12B10.13.1:exon:3;Parent=SPAC12B10.13.1;product=GID complex subunit Gid8;extra_copy_number=0;Name=gid8
+I	Liftoff	CDS	4616949	4617049	.	+	0	ID=SPAC12B10.13.1:CDS:1;Parent=SPAC12B10.13.1;product=GID complex subunit Gid8;extra_copy_number=0;Name=gid8
+I	Liftoff	CDS	4617114	4617309	.	+	1	ID=SPAC12B10.13.1:CDS:2;Parent=SPAC12B10.13.1;product=GID complex subunit Gid8;extra_copy_number=0;Name=gid8
+I	Liftoff	CDS	4617354	4617779	.	+	0	ID=SPAC12B10.13.1:CDS:3;Parent=SPAC12B10.13.1;product=GID complex subunit Gid8;extra_copy_number=0;Name=gid8
+I	Liftoff	gene	4618077	4620132	.	-	.	ID=SPAC12B10.14c;Name=tea5;characterisation_status=conserved unknown;uniprot=Q10447;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC12B10.14c_0
+I	Liftoff	mRNA	4618077	4620132	.	-	.	ID=SPAC12B10.14c.1;Parent=SPAC12B10.14c;product=pseudokinase Tea5;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=tea5
+I	Liftoff	exon	4618077	4618131	.	-	.	ID=SPAC12B10.14c.1:exon:2;Parent=SPAC12B10.14c.1;product=pseudokinase Tea5;extra_copy_number=0;Name=tea5
+I	Liftoff	exon	4618190	4620132	.	-	.	ID=SPAC12B10.14c.1:exon:1;Parent=SPAC12B10.14c.1;product=pseudokinase Tea5;extra_copy_number=0;Name=tea5
+I	Liftoff	CDS	4618077	4618131	.	-	1	ID=SPAC12B10.14c.1:CDS:2;Parent=SPAC12B10.14c.1;product=pseudokinase Tea5;extra_copy_number=0;Name=tea5
+I	Liftoff	CDS	4618190	4620132	.	-	0	ID=SPAC12B10.14c.1:CDS:1;Parent=SPAC12B10.14c.1;product=pseudokinase Tea5;extra_copy_number=0;Name=tea5
+I	TBtools	gene	4620715	4621216	.	-	.	ID=SPAC12B10.15c;Name=rnh203;characterisation_status=biological role inferred;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC12B10.15c_0
+I	GSAman	mRNA	4620715	4621216	.	-	.	ID=SPAC12B10.15c.1;Parent=SPAC12B10.15c;product=ribonuclease H2 complex subunit Rnh203;extra_copy_number=0;matches_ref_protein=True;valid_ORF=True;Name=rnh203
+I	GSAman	exon	4620715	4620732	.	-	.	ID=SPAC12B10.15c.1:exon:2;Parent=SPAC12B10.15c.1;product=ribonuclease H2 complex subunit Rnh203;extra_copy_number=0;Name=rnh203
+I	GSAman	exon	4620803	4621216	.	-	.	ID=SPAC12B10.15c.1:exon:1;Parent=SPAC12B10.15c.1;product=ribonuclease H2 complex subunit Rnh203;extra_copy_number=0;Name=rnh203
+I	GSAman	CDS	4620715	4620732	.	-	0	ID=SPAC12B10.15c.1:CDS:2;Parent=SPAC12B10.15c.1;product=ribonuclease H2 complex subunit Rnh203;extra_copy_number=0;Name=rnh203
+I	GSAman	CDS	4620803	4621216	.	-	0	ID=SPAC12B10.15c.1:CDS:1;Parent=SPAC12B10.15c.1;product=ribonuclease H2 complex subunit Rnh203;extra_copy_number=0;Name=rnh203
+I	Liftoff	gene	4622037	4623731	.	-	.	ID=SPAC12B10.16c;Name=mug157;characterisation_status=biological role inferred;uniprot=Q10449;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC12B10.16c_0
+I	Liftoff	mRNA	4622037	4623731	.	-	.	ID=SPAC12B10.16c.1;Parent=SPAC12B10.16c;product=alpha-mannosidase GH125 family Mug157;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=mug157
+I	Liftoff	exon	4622037	4623491	.	-	.	ID=SPAC12B10.16c.1:exon:2;Parent=SPAC12B10.16c.1;product=alpha-mannosidase GH125 family Mug157;extra_copy_number=0;Name=mug157
+I	Liftoff	exon	4623657	4623731	.	-	.	ID=SPAC12B10.16c.1:exon:1;Parent=SPAC12B10.16c.1;product=alpha-mannosidase GH125 family Mug157;extra_copy_number=0;Name=mug157
+I	Liftoff	CDS	4622037	4623491	.	-	0	ID=SPAC12B10.16c.1:CDS:2;Parent=SPAC12B10.16c.1;product=alpha-mannosidase GH125 family Mug157;extra_copy_number=0;Name=mug157
+I	Liftoff	CDS	4623657	4623731	.	-	0	ID=SPAC12B10.16c.1:CDS:1;Parent=SPAC12B10.16c.1;product=alpha-mannosidase GH125 family Mug157;extra_copy_number=0;Name=mug157
+I	Liftoff	gene	4626418	4626654	.	-	.	ID=SPAC1093.07;characterisation_status=dubious;uniprot=G2TRJ6;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC1093.07_0;Name=SPAC1093.07
+I	Liftoff	mRNA	4626418	4626654	.	-	.	ID=SPAC1093.07.1;Parent=SPAC1093.07;product=dubious;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0;Name=SPAC1093.07
+I	Liftoff	exon	4626418	4626654	.	-	.	ID=SPAC1093.07.1:exon:1;Parent=SPAC1093.07.1;product=dubious;extra_copy_number=0;Name=SPAC1093.07
+I	Liftoff	CDS	4626418	4626654	.	-	0	ID=SPAC1093.07.1:CDS:1;Parent=SPAC1093.07.1;product=dubious;extra_copy_number=0;Name=SPAC1093.07

@@ -1,0 +1,36 @@
+I	Liftoff	gene	432958	436395	.	+	.	ID=SPAC31A2.16;Name=gef2;characterisation_status=biological role published;uniprot=Q09733;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC31A2.16_0
+I	Liftoff	mRNA	432958	436395	.	+	.	ID=SPAC31A2.16.1;Parent=SPAC31A2.16;product=RhoGEF Gef2;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	435849	436395	.	+	.	ID=SPAC31A2.16.1:exon:4;Parent=SPAC31A2.16.1;product=RhoGEF Gef2;extra_copy_number=0
+I	Liftoff	CDS	435849	436395	.	+	1	ID=SPAC31A2.16.1:CDS:4;Parent=SPAC31A2.16.1;product=RhoGEF Gef2;extra_copy_number=0
+I	Liftoff	gene	436969	437715	.	-	.	ID=SPAC13C5.01c;Name=pre9;characterisation_status=biological role published;uniprot=Q09682;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC13C5.01c_0
+I	Liftoff	mRNA	436969	437715	.	-	.	ID=SPAC13C5.01c.1;Parent=SPAC13C5.01c;product=20S proteasome complex subunit alpha 3 Pre9;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	436969	437715	.	-	.	ID=SPAC13C5.01c.1:exon:1;Parent=SPAC13C5.01c.1;product=20S proteasome complex subunit alpha 3 Pre9;extra_copy_number=0
+I	Liftoff	CDS	436969	437715	.	-	0	ID=SPAC13C5.01c.1:CDS:1;Parent=SPAC13C5.01c.1;product=20S proteasome complex subunit alpha 3 Pre9;extra_copy_number=0
+I	Liftoff	gene	438522	439834	.	+	.	ID=SPAC13C5.02;Name=dre4;characterisation_status=biological role published;uniprot=Q09685;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC13C5.02_0
+I	Liftoff	mRNA	438522	439834	.	+	.	ID=SPAC13C5.02.1;Parent=SPAC13C5.02;product=splicing associated factor Dre4;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	438522	438561	.	+	.	ID=SPAC13C5.02.1:exon:1;Parent=SPAC13C5.02.1;product=splicing associated factor Dre4;extra_copy_number=0
+I	Liftoff	exon	438598	438814	.	+	.	ID=SPAC13C5.02.1:exon:2;Parent=SPAC13C5.02.1;product=splicing associated factor Dre4;extra_copy_number=0
+I	Liftoff	exon	438856	439834	.	+	.	ID=SPAC13C5.02.1:exon:3;Parent=SPAC13C5.02.1;product=splicing associated factor Dre4;extra_copy_number=0
+I	Liftoff	CDS	438522	438561	.	+	0	ID=SPAC13C5.02.1:CDS:1;Parent=SPAC13C5.02.1;product=splicing associated factor Dre4;extra_copy_number=0
+I	Liftoff	CDS	438598	438814	.	+	2	ID=SPAC13C5.02.1:CDS:2;Parent=SPAC13C5.02.1;product=splicing associated factor Dre4;extra_copy_number=0
+I	Liftoff	CDS	438856	439834	.	+	1	ID=SPAC13C5.02.1:CDS:3;Parent=SPAC13C5.02.1;product=splicing associated factor Dre4;extra_copy_number=0
+I	TBtools	gene	439974	441811	.	+	.	ID=SPAC13C5.03;Name=tht1;characterisation_status=biological role published;uniprot=Q09684;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC13C5.03_0
+I	GSAman	mRNA	439974	441811	.	+	.	ID=SPAC13C5.03.1;Parent=SPAC13C5.03;product=nuclear membrane protein involved in karyogamy Tht1;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	GSAman	exon	439974	440436	.	+	.	ID=SPAC13C5.03.1:exon:1;Parent=SPAC13C5.03.1;product=nuclear membrane protein involved in karyogamy Tht1;extra_copy_number=0
+I	Liftoff	exon	440479	441083	.	+	.	ID=SPAC13C5.03.1:exon:2;Parent=SPAC13C5.03.1;product=nuclear membrane protein involved in karyogamy Tht1;extra_copy_number=0
+I	Liftoff	exon	441146	441811	.	+	.	ID=SPAC13C5.03.1:exon:3;Parent=SPAC13C5.03.1;product=nuclear membrane protein involved in karyogamy Tht1;extra_copy_number=0
+I	GSAman	CDS	439974	440436	.	+	0	ID=SPAC13C5.03.1:CDS:1;Parent=SPAC13C5.03.1;product=nuclear membrane protein involved in karyogamy Tht1;extra_copy_number=0
+I	Liftoff	CDS	440479	441083	.	+	2	ID=SPAC13C5.03.1:CDS:2;Parent=SPAC13C5.03.1;product=nuclear membrane protein involved in karyogamy Tht1;extra_copy_number=0
+I	Liftoff	CDS	441146	441811	.	+	0	ID=SPAC13C5.03.1:CDS:3;Parent=SPAC13C5.03.1;product=nuclear membrane protein involved in karyogamy Tht1;extra_copy_number=0
+I	Liftoff	gene	442623	443369	.	+	.	ID=SPAC13C5.04;characterisation_status=conserved unknown;uniprot=Q09686;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC13C5.04_0
+I	Liftoff	mRNA	442623	443369	.	+	.	ID=SPAC13C5.04.1;Parent=SPAC13C5.04;product=class I glutamine amidotransferase family protein, conserved in fungi, bacteria, plants;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	442623	443369	.	+	.	ID=SPAC13C5.04.1:exon:1;Parent=SPAC13C5.04.1;product=class I glutamine amidotransferase family protein, conserved in fungi, bacteria, plants;extra_copy_number=0
+I	Liftoff	CDS	442623	443369	.	+	0	ID=SPAC13C5.04.1:CDS:1;Parent=SPAC13C5.04.1;product=class I glutamine amidotransferase family protein, conserved in fungi, bacteria, plants;extra_copy_number=0
+I	Liftoff	gene	444055	445696	.	-	.	ID=SPAC13C5.05c;characterisation_status=biological role inferred;uniprot=Q09687;so_term_name=protein_coding_gene;coverage=1.0;sequence_ID=1.0;valid_ORFs=1;extra_copy_number=0;copy_num_ID=SPAC13C5.05c_0
+I	Liftoff	mRNA	444055	445696	.	-	.	ID=SPAC13C5.05c.1;Parent=SPAC13C5.05c;product=N-acetylglucosamine-phosphate mutase;matches_ref_protein=True;valid_ORF=True;extra_copy_number=0
+I	Liftoff	exon	444055	445475	.	-	.	ID=SPAC13C5.05c.1:exon:3;Parent=SPAC13C5.05c.1;product=N-acetylglucosamine-phosphate mutase;extra_copy_number=0
+I	Liftoff	exon	445521	445606	.	-	.	ID=SPAC13C5.05c.1:exon:2;Parent=SPAC13C5.05c.1;product=N-acetylglucosamine-phosphate mutase;extra_copy_number=0
+I	Liftoff	exon	445647	445696	.	-	.	ID=SPAC13C5.05c.1:exon:1;Parent=SPAC13C5.05c.1;product=N-acetylglucosamine-phosphate mutase;extra_copy_number=0
+I	Liftoff	CDS	444055	445475	.	-	2	ID=SPAC13C5.05c.1:CDS:3;Parent=SPAC13C5.05c.1;product=N-acetylglucosamine-phosphate mutase;extra_copy_number=0
+I	Liftoff	CDS	445521	445606	.	-	1	ID=SPAC13C5.05c.1:CDS:2;Parent=SPAC13C5.05c.1;product=N-acetylglucosamine-phosphate mutase;extra_copy_number=0
+I	Liftoff	CDS	445647	445696	.	-	0	ID=SPAC13C5.05c.1:CDS:1;Parent=SPAC13C5.05c.1;product=N-acetylglucosamine-phosphate mutase;extra_copy_number=0

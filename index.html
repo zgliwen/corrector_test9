@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Gene Correction Project</title>
+    <style>
+        body { font-family: sans-serif; margin: 40px; }
+        h1 { border-bottom: 2px solid #eee; padding-bottom: 10px; }
+        ul { list-style-type: none; padding: 0; }
+        li { margin: 5px 0; }
+        a { text-decoration: none; color: #007bff; font-size: 1.1em; }
+        a:hover { text-decoration: underline; }
+        .search-box { margin-bottom: 20px; padding: 10px; font-size: 16px; width: 100%; max-width: 300px; }
+    </style>
+</head>
+<body>
+    <h1>Corrected Genes (6)</h1>
+    
+    <div style="margin: 10px 0 20px 0;">
+        <div style="font-weight:bold; margin-bottom:6px;">Summary (All corrected genes)</div>
+        <object data="index_summary.pdf" type="application/pdf" style="width:100%; height:10cm; border:1px solid #ddd; border-radius:6px;">
+            <a href="index_summary.pdf" target="_blank">Open Summary PDF</a>
+        </object>
+    </div>
+    
+    <input type="text" id="search" class="search-box" placeholder="Search gene ID or name..." onkeyup="filterList()">
+    <div style="margin:10px 0;">
+        <label><input type="checkbox" id="filter-af" onchange="filterList()"> AlphaFold</label>
+        <label style="margin-left:10px;"><input type="checkbox" id="filter-pae" onchange="filterList()"> PAE</label>
+        <label style="margin-left:10px;"><input type="checkbox" id="filter-summary" onchange="filterList()"> Summary</label>
+    </div>
+    <table id="gene-table" style="width:100%; border-collapse: collapse;">
+        <thead>
+            <tr style="text-align:left; border-bottom:1px solid #eee;">
+                <th style="padding:6px;">Gene</th>
+                <th style="padding:6px;">Name</th>
+				<th style="padding:6px;">Feature type</th>
+                <th style="padding:6px;">Product</th>
+                <th style="padding:6px;">Flags</th>
+            </tr>
+        </thead>
+        <tbody>
+        
+            <tr class="gene-row" 
+                data-id="SPAC12B10.15c" 
+                data-name="rnh203" 
+                data-af="1"
+                data-pae="1"
+                data-summary="1">
+                <td style="padding:6px;"><a href="pages/SPAC12B10.15c.html">SPAC12B10.15c</a></td>
+                <td style="padding:6px;">rnh203</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">ribonuclease H2 complex subunit Rnh203</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    <span style="background:#fff6e6; padding:2px 6px; border-radius:4px;">Summary</span>
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAC644.10" 
+                data-name="med11" 
+                data-af="1"
+                data-pae="1"
+                data-summary="1">
+                <td style="padding:6px;"><a href="pages/SPAC644.10.html">SPAC644.10</a></td>
+                <td style="padding:6px;">med11</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">mediator complex subunit Med11</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    <span style="background:#fff6e6; padding:2px 6px; border-radius:4px;">Summary</span>
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAC56F8.07" 
+                data-name="ema19" 
+                data-af="1"
+                data-pae="1"
+                data-summary="1">
+                <td style="padding:6px;"><a href="pages/SPAC56F8.07.html">SPAC56F8.07</a></td>
+                <td style="padding:6px;">ema19</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">ER membrane integral protein involved in protein targeting to mitochondrion Ema19</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    <span style="background:#fff6e6; padding:2px 6px; border-radius:4px;">Summary</span>
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAC1F8.07c" 
+                data-name="pdc101" 
+                data-af="1"
+                data-pae="1"
+                data-summary="1">
+                <td style="padding:6px;"><a href="pages/SPAC1F8.07c.html">SPAC1F8.07c</a></td>
+                <td style="padding:6px;">pdc101</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">pyruvate decarboxylase</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    <span style="background:#fff6e6; padding:2px 6px; border-radius:4px;">Summary</span>
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAC13C5.03" 
+                data-name="tht1" 
+                data-af="1"
+                data-pae="1"
+                data-summary="1">
+                <td style="padding:6px;"><a href="pages/SPAC13C5.03.html">SPAC13C5.03</a></td>
+                <td style="padding:6px;">tht1</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">nuclear membrane protein involved in karyogamy Tht1</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    <span style="background:#fff6e6; padding:2px 6px; border-radius:4px;">Summary</span>
+                </td>
+            </tr>
+        
+            <tr class="gene-row" 
+                data-id="SPAC23G3.02c" 
+                data-name="sib1" 
+                data-af="1"
+                data-pae="1"
+                data-summary="1">
+                <td style="padding:6px;"><a href="pages/SPAC23G3.02c.html">SPAC23G3.02c</a></td>
+                <td style="padding:6px;">sib1</td>
+				<td style="padding:6px;">protein_coding_gene</td>
+                <td style="padding:6px;">ferrichrome synthetase Sib1</td>
+                <td style="padding:6px;">
+                    <span style="background:#e6f0ff; padding:2px 6px; border-radius:4px; margin-right:4px;">AF</span>
+                    <span style="background:#e6fff0; padding:2px 6px; border-radius:4px; margin-right:4px;">PAE</span>
+                    <span style="background:#fff6e6; padding:2px 6px; border-radius:4px;">Summary</span>
+                </td>
+            </tr>
+        
+        </tbody>
+    </table>
+
+    <script>
+        function filterList() {
+            const q = document.getElementById('search').value.toUpperCase();
+            const needAF = document.getElementById('filter-af').checked;
+            const needPAE = document.getElementById('filter-pae').checked;
+            const needSummary = document.getElementById('filter-summary').checked;
+            const rows = document.getElementsByClassName('gene-row');
+            for (let i = 0; i < rows.length; i++) {
+                const r = rows[i];
+                const id = r.getAttribute('data-id').toUpperCase();
+                const name = (r.getAttribute('data-name') || '').toUpperCase();
+                const hasAF = r.getAttribute('data-af') === '1';
+                const hasPAE = r.getAttribute('data-pae') === '1';
+                const hasSummary = r.getAttribute('data-summary') === '1';
+                const matchText = id.indexOf(q) > -1 || name.indexOf(q) > -1;
+                const matchFlags = (!needAF || hasAF) && (!needPAE || hasPAE) && (!needSummary || hasSummary);
+                r.style.display = (matchText && matchFlags) ? '' : 'none';
+            }
+        }
+    </script>
+</body>
+</html>
